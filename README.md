@@ -2,14 +2,16 @@
 
 ### Junior Software Developer | Python, .NET, SQL, AI & Automation
 
-I build practical applications while developing my skills in backend development, automation, databases, artificial intelligence and Linux environments. I enjoy turning real problems into working software and learning through hands-on projects.
+I am a software developer in continuous learning, building practical projects to strengthen my skills in backend development, automation, databases and Linux infrastructure.
 
-- 🔭 Currently improving full-stack and backend projects
-- 🌱 Learning more about Python, C#/.NET, SQL, AI and software architecture
-- 🛠️ Interested in APIs, automation, Linux, Docker and reliable deployments
-- 🤝 Open to junior developer opportunities and collaborative projects
+I use Codex and GPT as development assistants for research, planning, debugging and documentation. I remain responsible for the decisions, configuration, implementation and validation of my projects.
 
-## Technologies and tools
+- 🔭 Building practical applications and improving my home lab
+- 🌱 Learning Python, C#/.NET, SQL, APIs and applied AI
+- 🐧 Practising Linux administration, SSH, Docker and self-hosting
+- 🧭 Interested in junior software development and automation opportunities
+
+## Technologies I am working with
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -22,7 +24,7 @@ I build practical applications while developing my skills in backend development
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## Featured project
+## Portfolio
 
 ### [Bill Scheduler / Agendador de Contas](https://github.com/Odecius/Agenda-de-Contas)
 
@@ -30,15 +32,17 @@ A .NET 8 web application for managing recurring bills, monthly due dates and pay
 
 **Highlights:** ASP.NET Core Minimal API, responsive frontend, local JSON persistence, automated backups, CSV export, optional authentication, Docker Compose, Telegram Bot API and automated tests.
 
-## How I work with AI
+### Linux Home Lab / Personal Server — hands-on learning project
 
-I use AI-assisted development tools to accelerate research, implementation, testing and documentation while maintaining ownership of technical decisions and validating the resulting software.
+A personal Linux server that I connect to and administer via SSH. I configured Docker Compose workloads, persistent storage, services, automated backup routines and application deployments. The environment is an ongoing hands-on project where I learn how software moves from local development towards maintainable self-hosting.
 
 ## Português 🇧🇷
 
-Sou desenvolvedor de software júnior em formação, criando aplicações práticas enquanto desenvolvo conhecimentos em backend, automação, bancos de dados, inteligência artificial e ambientes Linux. Gosto de transformar problemas reais em software funcional e aprender por meio de projetos.
+Sou desenvolvedor de software júnior em aprendizagem contínua. Crio projetos práticos para desenvolver conhecimentos em backend, automação, bancos de dados e infraestrutura Linux.
 
-Atualmente, busco oportunidades de nível júnior e projetos colaborativos nos quais eu possa continuar evoluindo e contribuir com soluções bem documentadas e testadas.
+Utilizo Codex e GPT como ferramentas de apoio para pesquisa, planejamento, depuração e documentação. As decisões, configurações, implementações e validações dos projetos são conduzidas por mim.
+
+Busco uma oportunidade júnior na qual eu possa continuar aprendendo, contribuir com responsabilidade e evoluir com uma equipe experiente.
 
 ## Contact
 
