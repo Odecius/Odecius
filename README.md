@@ -1,49 +1,56 @@
-# Hi, I'm Odecio Souza 👋
+# Hi, I'm Odecio Souza
 
-### Junior Software Developer | Python, .NET, SQL, AI & Automation
+Junior Software Developer focused on backend development, automation and practical infrastructure.
 
-I am a software developer in continuous learning, building practical projects to strengthen my skills in backend development, automation, databases and Linux infrastructure.
+I build projects with C#/.NET, Python and PostgreSQL, with an emphasis on clear domain rules, security, automated testing and honest documentation. I am looking for a junior software, backend or automation role where I can contribute responsibly and continue learning with an experienced team.
 
-I use Codex and GPT as development assistants for research, planning, debugging and documentation. I remain responsible for the decisions, configuration, implementation and validation of my projects.
+I use AI-assisted development tools for research, planning, debugging and documentation, while remaining responsible for implementation decisions, validation and final results.
 
-- 🔭 Building practical applications and improving my home lab
-- 🌱 Learning Python, C#/.NET, SQL, APIs and applied AI
-- 🐧 Practising Linux administration, SSH, Docker and self-hosting
-- 🧭 Interested in junior software development and automation opportunities
-
-## Technologies I am working with
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-## Portfolio
+## Featured Projects
 
 ### [Bill Scheduler / Agendador de Contas](https://github.com/Odecius/Agenda-de-Contas)
 
-A .NET 8 web application for managing recurring bills, monthly due dates and payment status, with Telegram reminders and deployment support for Linux.
+A .NET 8 bill-management application with recurring payments, Telegram reminders, Docker deployment and automated backups. Its current JSON production runtime is being evolved through a controlled PostgreSQL, Identity and multi-family foundation with server-side tenant isolation and migration tooling.
 
-**Highlights:** ASP.NET Core Minimal API, responsive frontend, local JSON persistence, automated backups, CSV export, optional authentication, Docker Compose, Telegram Bot API and automated tests.
+### [ABC Prospect](https://github.com/Odecius/Prospect)
 
-### Linux Home Lab / Personal Server — hands-on learning project
+An internal prospecting workflow built with Python, FastAPI, PostgreSQL, SQLAlchemy and Alembic. It combines explainable opportunity scoring, Google Places research, an auditable commercial pipeline and AI-assisted drafts that always require human review.
 
-A personal Linux server that I connect to and administer via SSH. I configured Docker Compose workloads, persistent storage, services, automated backup routines and application deployments. The environment is an ongoing hands-on project where I learn how software moves from local development towards maintainable self-hosting.
+### [Jogo do Velho](https://github.com/Odecius/Jogo-do-Velho)
 
-## Português 🇧🇷
+A .NET 8 real-time multiplayer tic-tac-toe project using SignalR, temporary avatars, PostgreSQL metadata, protected player sessions and automated security tests. The complete implementation and production validation are currently under review in Draft PR #1 before integration into `main`.
 
-Sou desenvolvedor de software júnior em aprendizagem contínua. Crio projetos práticos para desenvolver conhecimentos em backend, automação, bancos de dados e infraestrutura Linux.
+### [Self-Hosted Infrastructure](https://github.com/Odecius/ABC-Solutions-Self-Hosted-Infrastructure)
 
-Utilizo Codex e GPT como ferramentas de apoio para pesquisa, planejamento, depuração e documentação. As decisões, configurações, implementações e validações dos projetos são conduzidas por mim.
+A sanitized documentation project covering Ubuntu Server, Docker, private administration, Prometheus/Grafana monitoring, PostgreSQL backups, off-host replication, restore testing and security hardening.
 
-Busco uma oportunidade júnior na qual eu possa continuar aprendendo, contribuir com responsabilidade e evoluir com uma equipe experiente.
+## Skills
+
+- **Backend:** Python, C#, .NET 8, FastAPI, ASP.NET Core, Minimal APIs, SignalR
+- **Data:** PostgreSQL, SQL, SQLAlchemy, Alembic, Entity Framework Core
+- **Testing:** pytest, .NET unit/integration testing, disposable database testing
+- **Infrastructure:** Linux, Docker, Docker Compose, Cloudflare, Tailscale, Prometheus, Grafana
+- **Tools:** Git, GitHub, VS Code
+
+## What I Value
+
+- Small, reviewable changes with clear validation
+- Security and privacy considered during design
+- Tests that exercise real boundaries, not only happy paths
+- Documentation that states current status and limitations honestly
+- Human accountability when using AI-assisted tools
+
+## Current Focus
+
+- Backend development with .NET and Python
+- PostgreSQL-backed application design
+- Authentication, authorization and tenant isolation
+- Automation, observability, backup and recovery
+
+## Português
+
+Sou desenvolvedor de software júnior, com foco em backend, automação e infraestrutura prática. Procuro uma oportunidade para contribuir com responsabilidade, consolidar conhecimentos em .NET, Python e bancos de dados e evoluir junto a uma equipe experiente.
 
 ## Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Odecio_Souza-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/odecio-souza-871987288/)
+[LinkedIn — Odecio Souza](https://www.linkedin.com/in/odecio-souza-871987288/)
